@@ -1,3 +1,3 @@
-* Getting Started
-* How it works
-* How to use
+* [Getting Started](https://github.com/Zorrander/LittleHelper/wiki/Getting-Started)
+* [How it works](https://github.com/Zorrander/LittleHelper/wiki/How-it-works)
+* [How to use](https://github.com/Zorrander/LittleHelper/wiki/How-to-use)
